@@ -1,0 +1,7 @@
+checkout_id,customer_name,email,product_names,cart_value,currency,is_returning_customer,abandoned_at
+CO-10231,Fatou Diallo,fatou.diallo@example.com,"Leather Weekender Bag",214.00,USD,true,2026-07-16T14:32:00Z
+CO-10232,James Okoye,james.okoye@example.com,"Wireless Earbuds Pro",39.99,USD,false,2026-07-16T18:05:00Z
+CO-10233,Unknown,noemail-guest-4471@shop-checkout.local,"Yoga Mat, Resistance Bands Set",58.50,USD,false,2026-07-17T09:12:00Z
+CO-10234,Marie Lefevre,marie.lefevre@example.com,"Ceramic Cookware Set (10-piece)",312.00,USD,true,2026-07-17T11:47:00Z
+CO-10235,Tariq Hassan,tariq.hassan@example.com,"Phone Case",14.99,USD,false,2026-07-17T20:58:00Z
+CO-10236,Sophie Bernard,sophie.bernard@example.com,"Winter Jacket, Wool Scarf",189.00,USD,true,2026-07-18T08:21:00Z
