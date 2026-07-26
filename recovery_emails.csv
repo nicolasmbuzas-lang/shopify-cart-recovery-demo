@@ -1,63 +1,63 @@
 checkout_id,customer_name,email,product_names,cart_value,currency,is_returning_customer,abandoned_at,segment,priority,recommended_incentive,email_subject,email_body
-CO-10231,Fatou Diallo,fatou.diallo@example.com,Leather Weekender Bag,214.00,USD,true,2026-07-16T14:32:00Z,High-Value Returning,9,Free expedited shipping,"Still thinking it over, Fatou?","Hi Fatou,
+CO-10231,Fatou Diallo,fatou.diallo@example.com,Leather Weekender Bag,214.00,USD,true,2026-07-16T14:32:00Z,High-Value Returning,9,Free expedited shipping,"Still eyeing the Leather Weekender, Fatou?","Hi Fatou,
 
-Thank you for being back with us! We noticed you left the Leather Weekender Bag in your cart, and we wanted to make sure you didn't lose track of it. It's one of our favorites for weekend getaways and everyday adventures alike.
+Thanks for being a returning customer — it means a lot to us! We noticed you left the Leather Weekender Bag in your cart. It's one of our favorites, handcrafted to be your go-to companion for quick getaways and everyday adventures alike.
 
-Your bag is still waiting whenever you're ready. To make things easier, we'd like to include free expedited shipping on your order — no code needed, it'll be applied when you check out.
+Your cart is still saved, so whenever you're ready you can pick up right where you left off. As a small thank-you for coming back, we'd like to offer you free expedited shipping on this order — no code needed, it'll be applied at checkout.
 
-If you have any questions about the leather, sizing, or care, just reply to this email and we'll be happy to help.
-
-Warm regards,
-The Team"
-CO-10234,Marie Lefevre,marie.lefevre@example.com,Ceramic Cookware Set (10-piece),312.00,USD,true,2026-07-17T11:47:00Z,High-Value Returning,9,Free shipping on your order,"Still thinking it over, Marie? Your Ceramic Cookware Set is waiting","Hi Marie,
-
-Thanks for coming back to shop with us! We noticed you left the Ceramic Cookware Set (10-piece) in your cart, and we wanted to make sure it didn't slip away by accident.
-
-It's one of our favorites for a reason — a complete set that covers just about everything you'd want in the kitchen, built to last through plenty of home-cooked meals.
-
-As a thank-you for being a returning customer, we'd love to cover free shipping on your order whenever you're ready to check out. No rush at all — your cart will be here when the timing feels right.
-
-If you have any questions about the set or need a hand, just reply to this email and we'll be happy to help.
+If you have any questions about the bag or want help deciding, just reply to this email. We're happy to help.
 
 Warmly,
 The Team"
-CO-10236,Sophie Bernard,sophie.bernard@example.com,"Winter Jacket, Wool Scarf",189.00,USD,true,2026-07-18T08:21:00Z,High-Value Returning,9,Free express shipping on this order,"Your Winter Jacket & Wool Scarf are waiting, Sophie","Hi Sophie,
+CO-10234,Marie Lefevre,marie.lefevre@example.com,Ceramic Cookware Set (10-piece),312.00,USD,true,2026-07-17T11:47:00Z,High-Value Returning,9,Free shipping on this order,"Your Ceramic Cookware Set is waiting, Marie","Hi Marie,
 
-Welcome back! We noticed you left your Winter Jacket and Wool Scarf in your cart, and we wanted to make sure they didn't slip away before the colder days set in.
+Thanks for being a returning customer! We noticed you left the 10-piece Ceramic Cookware Set in your cart, and we wanted to make sure it didn't slip away.
 
-Since you're a valued returning customer, we'd love to cover free express shipping on this order so your new pieces arrive quickly and ready to wear.
+It's a favorite for a reason — a full set that covers just about everything from morning eggs to weeknight dinners, with an easy-clean ceramic finish. If you're still thinking it over, that's completely fine.
 
-Whenever you're ready, your cart is saved and just a click away. If you have any questions about sizing or fabric, just reply to this email and we'll be happy to help.
+To make it a little easier, we'd love to cover the shipping on this order for you. Just head back to your cart whenever you're ready and it'll be waiting.
 
-Stay warm,
+If you have any questions about the set or need a hand, simply reply to this email — we're happy to help.
+
+Warmly,
 The Team"
-CO-10233,Unknown,noemail-guest-4471@shop-checkout.local,"Yoga Mat, Resistance Bands Set",58.50,USD,false,2026-07-17T09:12:00Z,Low-Value New,3,Free shipping on your first order,Your Yoga Mat and Resistance Bands are waiting,"Hi there,
+CO-10236,Sophie Bernard,sophie.bernard@example.com,"Winter Jacket, Wool Scarf",189.00,USD,true,2026-07-18T08:21:00Z,High-Value Returning,9,Free shipping on this order,"Your Winter Jacket & Wool Scarf are waiting, Sophie","Hi Sophie,
 
-We noticed you left a few things in your cart — the Yoga Mat and Resistance Bands Set. They make a great pair for building a simple, effective home workout routine.
+Thanks for being a returning customer — it means a lot to us! We noticed you left your Winter Jacket and Wool Scarf in your cart, and we wanted to make sure they didn't slip away before the cold really sets in.
 
-Your items are still saved, so whenever you're ready you can pick up right where you left off. To make it easy, we'd love to cover free shipping on your first order.
+That pairing is a favorite for staying warm and looking great all season. If you'd like to complete your order, we'd be glad to cover free shipping for you.
+
+You can pick up right where you left off whenever you're ready — no rush at all. And if you have any questions about sizing or the fabric, just reply to this email and we'll be happy to help.
+
+Warmly,
+The Team"
+CO-10233,Unknown,noemail-guest-4471@shop-checkout.local,"Yoga Mat, Resistance Bands Set",58.50,USD,false,2026-07-17T09:12:00Z,Low-Value New,3,Free shipping on your first order,Your Yoga Mat is still waiting,"Hi there,
+
+We noticed you left a few things in your cart — the Yoga Mat and Resistance Bands Set. Great picks for building a flexible home workout routine!
+
+Your items are still saved, so whenever you're ready, you can pick up right where you left off. As a little welcome, we'd love to cover shipping on your first order.
 
 If you have any questions about the products, just reply to this email — we're happy to help.
 
 Happy training,
 The Team"
-CO-10232,James Okoye,james.okoye@example.com,Wireless Earbuds Pro,39.99,USD,false,2026-07-16T18:05:00Z,Low-Value New,2,Free shipping,Your Wireless Earbuds Pro are waiting,"Hi James,
+CO-10232,James Okoye,james.okoye@example.com,Wireless Earbuds Pro,39.99,USD,false,2026-07-16T18:05:00Z,Low-Value New,2,Free shipping on your first order,"Your Wireless Earbuds Pro are still waiting, James","Hi James,
 
-Thanks for stopping by! We noticed you left the Wireless Earbuds Pro in your cart. They're a favorite for their crisp sound and all-day comfort, and we saved everything so you can pick up right where you left off.
+Thanks for stopping by! We noticed you left the Wireless Earbuds Pro in your cart, and we wanted to make sure you didn't lose your spot.
 
-To make things a little easier, we'd love to cover shipping on your order. Just head back to checkout whenever you're ready.
+They're a favorite for their crisp sound and all-day comfort, and they'll be ready whenever you are. To make things a little easier, we'd love to offer you free shipping on your first order.
 
-If you have any questions about the earbuds or anything else, just reply to this email — we're happy to help.
+If you have any questions about the earbuds, just reply to this email — we're happy to help.
 
-Welcome aboard,
+Happy listening,
 The Team"
-CO-10235,Tariq Hassan,tariq.hassan@example.com,Phone Case,14.99,USD,false,2026-07-17T20:58:00Z,Low-Value New,1,None,"You left a phone case behind, Tariq","Hi Tariq,
+CO-10235,Tariq Hassan,tariq.hassan@example.com,Phone Case,14.99,USD,false,2026-07-17T20:58:00Z,Low-Value New,2,Free shipping on your order,"Your phone case is waiting, Tariq","Hi Tariq,
 
-Thanks for stopping by! We noticed you left a Phone Case in your cart and wanted to make sure it didn't slip through the cracks. It's still saved and ready whenever you are.
+Thanks for stopping by! We noticed you left a Phone Case in your cart and wanted to make sure everything went smoothly on your end.
 
-If you have any questions about fit or materials, just reply to this email — we're happy to help.
+It's still saved and ready whenever you are. To make it easy, we'd love to cover shipping on this order for you.
 
-Ready to finish up? Your cart is waiting for you.
+If you have any questions about the case or need help checking out, just reply to this email — we're happy to help.
 
-Warm regards,
+Warmly,
 The Team"
