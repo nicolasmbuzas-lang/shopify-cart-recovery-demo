@@ -17,12 +17,14 @@ import os
 import sys
 
 import anthropic
+import requests
 from dotenv import load_dotenv
 from pydantic import BaseModel, Field
 
 load_dotenv()
 
 MODEL = os.environ.get("CLAUDE_MODEL", "claude-opus-4-8")
+SHOPIFY_API_VERSION = "2025-01"
 
 SYSTEM_PROMPT = """You are an e-commerce lifecycle marketer for a Shopify store. \
 Given an abandoned checkout (products, cart value, currency, and whether the \
@@ -69,6 +71,70 @@ def plan_recovery(client: anthropic.Anthropic, checkout: dict) -> RecoveryPlan:
     return response.parsed_output
 
 
+ABANDONED_CHECKOUTS_QUERY = """
+query AbandonedCheckouts($first: Int!) {
+  abandonedCheckouts(first: $first) {
+    edges {
+      node {
+        id
+        createdAt
+        totalPriceSet { shopMoney { amount currencyCode } }
+        customer {
+          firstName
+          lastName
+          numberOfOrders
+          defaultEmailAddress { emailAddress }
+        }
+        lineItems(first: 20) {
+          edges { node { title } }
+        }
+      }
+    }
+  }
+}
+"""
+
+
+def fetch_shopify_abandoned_checkouts(domain: str, token: str) -> list[dict]:
+    url = f"https://{domain}/admin/api/{SHOPIFY_API_VERSION}/graphql.json"
+    response = requests.post(
+        url,
+        headers={"X-Shopify-Access-Token": token, "Content-Type": "application/json"},
+        json={"query": ABANDONED_CHECKOUTS_QUERY, "variables": {"first": 50}},
+    )
+    response.raise_for_status()
+    payload = response.json()
+    if payload.get("errors"):
+        raise RuntimeError(f"Shopify GraphQL error: {payload['errors']}")
+
+    checkouts = []
+    for edge in payload["data"]["abandonedCheckouts"]["edges"]:
+        node = edge["node"]
+        customer = node.get("customer") or {}
+        product_names = ", ".join(
+            item["node"]["title"] for item in node["lineItems"]["edges"]
+        )
+        money = node["totalPriceSet"]["shopMoney"]
+        checkouts.append(
+            {
+                "checkout_id": node["id"],
+                "customer_name": (
+                    f"{customer.get('firstName', '')} {customer.get('lastName', '')}".strip()
+                    or "Unknown"
+                ),
+                "email": (customer.get("defaultEmailAddress") or {}).get(
+                    "emailAddress", "unknown"
+                ),
+                "product_names": product_names,
+                "cart_value": money["amount"],
+                "currency": money["currencyCode"],
+                "is_returning_customer": str((customer.get("numberOfOrders") or 0) > 0).lower(),
+                "abandoned_at": node["createdAt"],
+            }
+        )
+    return checkouts
+
+
 def main() -> None:
     input_path = sys.argv[1] if len(sys.argv) > 1 else "abandoned_checkouts.csv"
     output_path = sys.argv[2] if len(sys.argv) > 2 else "recovery_emails.csv"
@@ -80,11 +146,19 @@ def main() -> None:
 
     client = anthropic.Anthropic()
 
-    with open(input_path, newline="", encoding="utf-8") as f:
-        checkouts = list(csv.DictReader(f))
+    store_domain = os.environ.get("SHOPIFY_STORE_DOMAIN")
+    access_token = os.environ.get("SHOPIFY_ADMIN_ACCESS_TOKEN")
+
+    if store_domain and access_token:
+        print(f"Fetching abandoned checkouts from {store_domain}...")
+        checkouts = fetch_shopify_abandoned_checkouts(store_domain, access_token)
+    else:
+        with open(input_path, newline="", encoding="utf-8") as f:
+            checkouts = list(csv.DictReader(f))
 
     if not checkouts:
-        sys.exit(f"No abandoned checkouts found in {input_path}")
+        source = store_domain if store_domain and access_token else input_path
+        sys.exit(f"No abandoned checkouts found in {source}")
 
     results = []
     for i, checkout in enumerate(checkouts, start=1):
